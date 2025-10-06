@@ -1,0 +1,4 @@
+Daftar kontribusi: 
+ - [ Kita sudah merevisi 3 kali dan ini yang terakhir] 
+ - [ ] Anggota 2 menambahkan satu baris teks di 
+sini. 
